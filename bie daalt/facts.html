@@ -1,0 +1,131 @@
+
+<html>
+<head>
+<title>Баримтууд</title>
+<style>
+body {
+    background-color: mistyrose;
+    text-align: center;
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr 2fr;
+    grid-template-areas:
+        "nav header header header"
+        "sidebar hero hero hero"
+        "sidebar card1 card2 card3"
+        "footer footer footer footer";
+    gap: 10px;
+    padding: 10px;
+}
+.nav {
+    grid-area: nav;
+    background-color: brown;
+    color: white;
+}
+.header {
+    grid-area: header;
+    background-color: crimson;
+    color: white;
+}
+.sidebar {
+    grid-area: sidebar;
+    background-color: indianred;
+    padding: 15px;
+}
+.hero {
+    grid-area: hero;
+    background-color: lightpink;
+    padding: 20px;
+}
+.card1 {
+    grid-area: card1;
+    background-color: peachpuff;
+    padding: 10px;
+}
+.card2 {
+    grid-area: card2;
+    background-color: peachpuff;
+    padding: 10px;
+}
+.card3 {
+    grid-area: card3;
+    background-color: peachpuff;
+    padding: 10px;
+}
+.footer {
+    grid-area: footer;
+    background-color: brown;
+    color: white;
+    padding: 15px;
+}
+a {
+    color: white;
+}
+img {
+    width: 90%;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="nav">
+    <h2>Цэс</h2>
+</div>
+
+<div class="header">
+    <h1>Сонирхолтой баримтууд</h1>
+</div>
+
+<div class="sidebar">
+    <h2>Хуудас</h2>
+    <a href="index.html">Нүүр</a>
+    <br><br>
+    <a href="characters.html">Дүрүүд</a>
+    <br><br>
+    <a href="story.html">Үйл явдал</a>
+    <br><br>
+    <a href="facts.html">Баримтууд</a>
+</div>
+
+<div class="hero">
+    <h2>Киноны тухай баримт</h2>
+    Turning Red кино 2022 оны гуравдугаар
+    сарын 11-нд нээлтээ хийсэн. энэ кино
+    нөхөрлөл, гэр бүл болон өсвөр насны
+    өөрчлөлтийг харуулдаг.
+</div>
+
+<div class="card1">
+    <h2>Найруулагч</h2>
+    <img src="https://m.media-amazon.com/images/M/MV5BNjczMzI5OTQ0OF5BMl5BanBnXkFtZTgwNTIwODU4NjM@._V1_.jpg">
+    <br>
+     Энэ хүүхэлдэйн киног Доми Ши
+    найруулсан.
+</div>
+
+<div class="card2">
+    <h2>Үйл явдлын байршил</h2>
+    <img src="https://cdn.authentik.com/canada/uploads/images/orig/dec_toronto/1-toronto-downtown-skyline-1000x600jpeg.jpg">
+    <br>
+    Киноны үйл явдал 2002 онд Канадын
+    Торонто хотод өрнөдөг.
+</div>
+
+<div class="card3">
+    <h2>Кино студи</h2>
+    <img src="https://static.wikia.nocookie.net/thq/images/1/1e/Disney_Pixar_background.png/revision/latest/thumbnail/width/360/height/450?cb=20180811112651">
+    <br>
+    киног Pixar Animation Studios
+    бүтээсэн.
+</div>
+
+<div class="footer">
+    Turning Red | 9A
+</div>
+
+</div>
+</body>
+</html>
