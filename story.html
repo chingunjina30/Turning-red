@@ -1,0 +1,131 @@
+
+<html>
+<head>
+<title>Үйл явдал</title>
+<style>
+body {
+    background-color: mistyrose;
+    text-align: center;
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr 2fr;
+    grid-template-areas:
+        "nav header header header"
+        "sidebar hero hero hero"
+        "sidebar card1 card2 card3"
+        "footer footer footer footer";
+    gap: 10px;
+    padding: 10px;
+}
+.nav {
+    grid-area: nav;
+    background-color: brown;
+    color: white;
+}
+.header {
+    grid-area: header;
+    background-color: crimson;
+    color: white;
+}
+.sidebar {
+    grid-area: sidebar;
+    background-color: indianred;
+    padding: 15px;
+}
+.hero {
+    grid-area: hero;
+    background-color: lightpink;
+    padding: 20px;
+}
+.card1 {
+    grid-area: card1;
+    background-color: peachpuff;
+    padding: 10px;
+}
+.card2 {
+    grid-area: card2;
+    background-color: peachpuff;
+    padding: 10px;
+}
+.card3 {
+    grid-area: card3;
+    background-color: peachpuff;
+    padding: 10px;
+}
+.footer {
+    grid-area: footer;
+    background-color: brown;
+    color: white;
+    padding: 15px;
+}
+a {
+    color: white;
+}
+img {
+    width: 90%;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="nav">
+    <h2>Цэс</h2>
+</div>
+
+<div class="header">
+    <h1>Киноны үйл явдал</h1>
+</div>
+
+<div class="sidebar">
+    <h2>Хуудас</h2>
+    <a href="index.html">Нүүр</a>
+    <br><br>
+    <a href="characters.html">Дүрүүд</a>
+    <br><br>
+    <a href="story.html">Үйл явдал</a>
+    <br><br>
+    <a href="facts.html">Баримтууд</a>
+</div>
+
+<div class="hero">
+    <h2>Үйл явдлын өрнөл</h2>
+    Мэй гэр бүлийнхээ нууцыг олж мэдсэнээр
+    түүний амьдрал өөрчлөгдөнө. Тэрээр олон
+    бэрхшээлтэй тулгарч, өөрийгөө илүү сайн
+    ойлгож эхэлдэг.
+</div>
+
+<div class="card1">
+    <h2>Хувирал</h2>
+    <img src="https://m.media-amazon.com/images/M/MV5BMmM4ZmEyNmUtODI2NC00OTZmLWIzMWEtMjllMzc2Zjg2NTFjXkEyXkFqcGdeQXN3aWZ0dw@@._V1_QL75_UY281_CR12,0,500,281_.jpg">
+    <br>
+    Нэгэн өглөө Мэй аварга том
+    улаан панда болж сэрдэг.
+</div>
+
+<div class="card2">
+    <h2>Бэрхшээл</h2>
+    <img src="https://img.aleteia.org/tr:w-1200,h-630,fo-auto,q-75,f-auto/uploads/2022/03/WEB3-TURNING-RED-DISNEY.jpg">
+    <br>
+    Мэй сэтгэл хөдлөл болон хувирлаа
+    удирдахад суралцдаг.
+</div>
+
+<div class="card3">
+    <h2>Өөрөөрөө байх</h2>
+    <img src="https://i0.wp.com/zoeyotoole.com/wp-content/uploads/2022/04/Turning-Red.jpg?fit=740%2C380&ssl=1">
+    <br>
+    Мэй өөрийн онцлогийг хүлээн зөвшөөрч,
+    өөрөөрөө байхыг сонгодог.
+</div>
+
+<div class="footer">
+    Turning Red | 9A
+</div>
+
+</div>
+</body>
+</html>

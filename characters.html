@@ -1,0 +1,130 @@
+
+<html>
+<head>
+<title>Дүрүүд</title>
+<style>
+body {
+    background-color: mistyrose;
+    text-align: center;
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr 2fr;
+    grid-template-areas:
+        "nav header header header"
+        "sidebar hero hero hero"
+        "sidebar card1 card2 card3"
+        "footer footer footer footer";
+    gap: 10px;
+    padding: 10px;
+}
+.nav {
+    grid-area: nav;
+    background-color: brown;
+    color: white;
+}
+.header {
+    grid-area: header;
+    background-color: crimson;
+    color: white;
+}
+.sidebar {
+    grid-area: sidebar;
+    background-color: indianred;
+    padding: 15px;
+}
+.hero {
+    grid-area: hero;
+    background-color: lightpink;
+    padding: 20px;
+}
+.card1 {
+    grid-area: card1;
+    background-color: peachpuff;
+    padding: 10px;
+}
+.card2 {
+    grid-area: card2;
+    background-color: peachpuff;
+    padding: 10px;
+}
+.card3 {
+    grid-area: card3;
+    background-color: peachpuff;
+    padding: 10px;
+}
+.footer {
+    grid-area: footer;
+    background-color: brown;
+    color: white;
+    padding: 15px;
+}
+a {
+    color: white;
+}
+img {
+    width: 90%;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="nav">
+    <h2>Цэс</h2>
+</div>
+
+<div class="header">
+    <h1>Киноны дүрүүд</h1>
+</div>
+
+<div class="sidebar">
+    <h2>Хуудас</h2>
+    <a href="index.html">Нүүр</a>
+    <br><br>
+    <a href="characters.html">Дүрүүд</a>
+    <br><br>
+    <a href="story.html">Үйл явдал</a>
+    <br><br>
+    <a href="facts.html">Баримтууд</a>
+</div>
+
+<div class="hero">
+    <h2>Гол дүрүүд</h2>
+    Кинонд Мэй Ли, түүний гэр бүл болон
+    найзуудын тухай гардаг. Дүр бүр өөрийн
+    гэсэн онцлог зан чанартай.
+</div>
+
+<div class="card1">
+    <h2>Мэй Ли</h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyTb15cvrTPzJd_Fbhj3clj4pv306CjSFMEFHeGkqBSg&s=10">
+    <br>
+    Хөгжим сонсож, найзуудтайгаа цагийг
+    өнгөрүүлэх дуртай 13 настай охин.
+</div>
+
+<div class="card2">
+    <h2>Мин Ли</h2>
+    <img src="https://images.openai.com/static-rsc-4/gGUfWHAOG0xQoqgiW7e-RzwBM4XI0kIoL754dYzcciDFY6I0vZnOCngVjFbDQZh_MeI1PPhZpJpS3q8t_z4BmDfFzNpvwiBJ8m59QO8a757fIRGjgyyjHRMnLDGe9vFBl1Q7cWAld1fWk2xvmpIjBl9Wrm3sdFSc1FbGb1O6-3I4muKOrG__BCk_g84AXVZ5?purpose=fullsize">
+    <br>
+    Мэйн халамжтай боловч хатуу
+    шаардлагатай ээж.
+</div>
+
+<div class="card3">
+    <h2>Мэйн найзууд</h2>
+    <img src="https://miro.medium.com/v2/resize:fit:1400/1*db_urPYKzfKwAZgJ8dhTAw.png">
+    <br>
+    Мириам, Прия, Эбби нар Мэйд
+    хүнд хэцүү үед нь тусалдаг.
+</div>
+
+<div class="footer">
+    Turning Red | 9
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,130 @@
+
+<html>
+<head>
+<title>Turning Red</title>
+<style>
+body {
+    background-color: mistyrose;
+    text-align: center;
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr 2fr;
+    grid-template-areas:
+        "nav header header header"
+        "sidebar hero hero hero"
+        "sidebar card1 card2 card3"
+        "footer footer footer footer";
+    gap: 10px;
+    padding: 10px;
+}
+.nav {
+    grid-area: nav;
+    background-color: brown;
+    color: white;
+}
+.header {
+    grid-area: header;
+    background-color: crimson;
+    color: white;
+}
+.sidebar {
+    grid-area: sidebar;
+    background-color: indianred;
+    padding: 15px;
+}
+.hero {
+    grid-area: hero;
+    background-color: lightpink;
+    padding: 20px;
+}
+.card1 {
+    grid-area: card1;
+    background-color: peachpuff;
+    padding: 10px;
+}
+.card2 {
+    grid-area: card2;
+    background-color: peachpuff;
+    padding: 10px;
+}
+.card3 {
+    grid-area: card3;
+    background-color: peachpuff;
+    padding: 10px;
+}
+.footer {
+    grid-area: footer;
+    background-color: brown;
+    color: white;
+    padding: 15px;
+}
+a {
+    color: white;
+}
+img {
+    width: 90%;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="nav">
+    <h2>Цэс</h2>
+</div>
+
+<div class="header">
+    <h1>Turning Red</h1>
+</div>
+
+<div class="sidebar">
+    <h2>Хуудас</h2>
+    <a href="index.html">Нүүр</a>
+    <br><br>
+    <a href="characters.html">Дүрүүд</a>
+    <br><br>
+    <a href="story.html">Үйл явдал</a>
+    <br><br>
+    <a href="facts.html">Баримтууд</a>
+</div>
+
+<div class="hero">
+    <h2>Киноны тухай</h2>
+    Turning Red нь 2022 онд Pixar студийн бүтээсэн
+    хүүхэлдэйн кино юм. Улаан панда болж хувирдаг
+    13 настай охины тухай өгүүлдэг.
+</div>
+
+<div class="card1">
+    <h2>Turning Red</h2>
+    <img src="https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/1000007473.jpg">
+    <br>
+    энэ кино өсвөр нас болон гэр бүлийн
+    харилцааг харуулдаг.
+</div>
+
+<div class="card2">
+    <h2>Улаан панда</h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE6wgaEIKm833vL2p4eb0eknujj8JuwA68YeSVhGcXXXCguNuCoenmppo&s=10">
+    <br>
+    Мэй сэтгэл нь ихэд хөдлөх үед
+    улаан панда болж хувирдаг.
+</div>
+
+<div class="card3">
+    <h2>Нөхөрлөл</h2>
+    <img src="https://d23.com/app/uploads/2022/03/1180w-600h_031022_meet-the-characters-turning-red_03.jpg">
+    <br>
+    Мэйн найзууд түүнд үргэлж тусалж,
+    дэмждэг.
+</div>
+
+<div class="footer">
+    Turning Red | 9A
+</div>
+
+</div>
+</body>
+</html>
